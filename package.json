@@ -1,0 +1,25 @@
+{
+  "name": "projeto-final-turma-1433",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roofranklin/projeto-final-turma-1433.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roofranklin/projeto-final-turma-1433/issues"
+  },
+  "homepage": "https://github.com/roofranklin/projeto-final-turma-1433#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
